@@ -2,6 +2,8 @@
 build/
 dist/
 __pycache__/
+.pytest_cache/
 *.pyc
 *.spec
 .DS_Store
+.ez_transcript_config.json
